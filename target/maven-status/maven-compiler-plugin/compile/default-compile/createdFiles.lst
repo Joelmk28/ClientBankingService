@@ -1,0 +1,12 @@
+com/jmk/proxy/ConvertionFrancDollarsResponse.class
+com/jmk/proxy/Account.class
+com/jmk/proxy/BankAccountService.class
+com/jmk/proxy/package-info.class
+com/jmk/proxy/ObjectFactory.class
+com/jmk/proxy/ConvertionFrancDollars.class
+com/jmk/proxy/BankWS.class
+com/jmk/proxy/RecuperationCompte.class
+com/jmk/proxy/ListeDesComptes.class
+com/jmk/proxy/ListeDesComptesResponse.class
+com/jmk/App.class
+com/jmk/proxy/RecuperationCompteResponse.class
